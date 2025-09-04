@@ -1,0 +1,297 @@
+{
+  "id": "892ac5e1-b57c-49ed-ab05-74e4a19ae655",
+  "tracked_paths": [
+    {
+      "editable": true,
+      "path": ".github/workflows/run-tests.yml"
+    },
+    {
+      "editable": false,
+      "path": ".gitignore"
+    },
+    {
+      "editable": true,
+      "path": "build.gradle"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/Client.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/ClientBuilder.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/Environment.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/OAuth2ClientCredentials.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/OAuth2Password.java"
+    },
+    {
+      "editable": true,
+      "path": "src/main/java/com/yourorg/authenticomjava/README.md"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/ServerGroup.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/ApiException.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/AuthBasic.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/AuthBearer.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/AuthKey.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/AuthKeyLocation.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/AuthProvider.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/BaseClient.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/BinaryResponse.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/DateTimeDeserializer.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/HttpRequestBuilder.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/OAuth2.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/OAuth2Form.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/ObjectMappers.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/Patch.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/PatchDeserializer.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/PatchSerializer.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/RequestOptions.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/ResponseHandler.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/RetryInterceptor.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/core/Suppliers.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/CreateDeliveryParams.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/CreateDeliveryParamsFileTypeEnum.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/DeliveryDetail.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/DeliveryListResponse.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/DeliveryOptions.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/DeliveryOptionsTypeEnum.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/FeedWithUpdatedData.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/JwtToken.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResult.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultInventory.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultInventoryRecordsItem.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultOpenRo.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultOpenRoRecordsItem.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultPartsInv.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultPartsInvRecordsItem.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultSales.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultSalesRecordsItem.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultService.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultServiceAppointment.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultServiceAppointmentRecordsItem.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultServiceRecordsItem.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultSpecialOrderParts.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/RetrieveDataResultSpecialOrderPartsRecordsItem.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/model/VendorFeedsUpdatedDataListFileTypeCodeEnum.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/Client.java"
+    },
+    {
+      "editable": true,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/README.md"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/delivery/DeliveryClient.java"
+    },
+    {
+      "editable": true,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/delivery/README.md"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/delivery/params/CreateRequest.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/delivery/params/GetRequest.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/delivery/params/ListRequest.java"
+    },
+    {
+      "editable": true,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/token/README.md"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/token/TokenClient.java"
+    },
+    {
+      "editable": true,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/vendor/README.md"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/vendor/VendorClient.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/vendor/feeds/FeedsClient.java"
+    },
+    {
+      "editable": true,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/vendor/feeds/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/vendor/feeds/updateddata/README.md"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/vendor/feeds/updateddata/UpdatedDataClient.java"
+    },
+    {
+      "editable": false,
+      "path": "src/main/java/com/yourorg/authenticomjava/resources/vendor/feeds/updateddata/params/ListRequest.java"
+    },
+    {
+      "editable": false,
+      "path": "src/test/java/com/yourorg/authenticomjava/DeliveryTestClient.java"
+    },
+    {
+      "editable": false,
+      "path": "src/test/java/com/yourorg/authenticomjava/TokenTestClient.java"
+    },
+    {
+      "editable": false,
+      "path": "src/test/java/com/yourorg/authenticomjava/VendorFeedsUpdatedDataTestClient.java"
+    }
+  ]
+}
